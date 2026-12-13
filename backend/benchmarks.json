@@ -212,10 +212,10 @@
     },
     {
       "strategy": "RL Controller (PPO)",
-      "battery": 12.0,
-      "mse": 0.0494,
-      "recall": 94.0,
-      "delay": 0.94
+      "battery": 10.3,
+      "mse": 0.0555,
+      "recall": 58.0,
+      "delay": 0.9
     }
   ],
   "tradeoff_curve": [
@@ -223,31 +223,31 @@
       "budget": 4,
       "periodic": 0.1213,
       "threshold": 0.0767,
-      "ppo": 0.0832
+      "ppo": 0.0761
     },
     {
       "budget": 8,
       "periodic": 0.0844,
       "threshold": 0.0586,
-      "ppo": 0.0591
+      "ppo": 0.0643
     },
     {
       "budget": 12,
       "periodic": 0.0625,
       "threshold": 0.0586,
-      "ppo": 0.0494
+      "ppo": 0.0555
     },
     {
       "budget": 16,
       "periodic": 0.0496,
       "threshold": 0.046,
-      "ppo": 0.0493
+      "ppo": 0.0501
     },
     {
       "budget": 20,
       "periodic": 0.0395,
       "threshold": 0.046,
-      "ppo": 0.0425
+      "ppo": 0.041
     }
   ],
   "recall_curve": [
@@ -255,31 +255,31 @@
       "budget": "4%",
       "periodic": 62.0,
       "threshold": 56.0,
-      "ppo": 48.0
+      "ppo": 36.0
     },
     {
       "budget": "8%",
       "periodic": 96.0,
       "threshold": 92.0,
-      "ppo": 94.0
+      "ppo": 50.0
     },
     {
       "budget": "12%",
       "periodic": 100.0,
       "threshold": 92.0,
-      "ppo": 94.0
+      "ppo": 58.0
     },
     {
       "budget": "16%",
       "periodic": 100.0,
       "threshold": 96.0,
-      "ppo": 86.0
+      "ppo": 66.0
     },
     {
       "budget": "20%",
       "periodic": 100.0,
       "threshold": 96.0,
-      "ppo": 100.0
+      "ppo": 90.0
     }
   ],
   "delay_curve": [
@@ -287,31 +287,31 @@
       "budget": 4,
       "periodic": 2.58,
       "threshold": 2.93,
-      "ppo": 3.0
+      "ppo": 2.56
     },
     {
       "budget": 8,
       "periodic": 1.54,
       "threshold": 1.87,
-      "ppo": 1.83
+      "ppo": 1.6
     },
     {
       "budget": 12,
       "periodic": 0.72,
       "threshold": 1.87,
-      "ppo": 0.94
+      "ppo": 0.9
     },
     {
       "budget": 16,
       "periodic": 0.44,
       "threshold": 0.79,
-      "ppo": 1.12
+      "ppo": 0.42
     },
     {
       "budget": 20,
       "periodic": 0.16,
       "threshold": 0.79,
-      "ppo": 0.48
+      "ppo": 0.18
     }
   ]
 }

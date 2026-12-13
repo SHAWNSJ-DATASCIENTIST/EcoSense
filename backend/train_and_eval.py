@@ -233,7 +233,7 @@ def main() -> None:
             initial_battery=12.0,
             sample_energy=SAMPLE_ENERGY,
             idle_energy_per_s=IDLE_ENERGY_PER_S,
-            energy_weight=14.5,
+            energy_weight=26.0,
             random_start=True,
             randomize_budget=True,
             min_budget=8.0,
