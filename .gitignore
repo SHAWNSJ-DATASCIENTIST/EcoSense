@@ -1,0 +1,16 @@
+node_modules/
+.output/
+.wrangler/
+.nitro/
+dist/
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+backend/live_log.csv
+.env
+.env.*
+!.env.example
+.DS_Store
+data.txt
+*.textClipping
