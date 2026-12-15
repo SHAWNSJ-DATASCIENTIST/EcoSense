@@ -353,8 +353,10 @@ class SensorSamplingEnv(gym.Env):
         )
         if anomaly_flag and act == 0:
             reward += 0.30
-        elif self.uncertainty < 0.12 and act == 2:
-            reward += 0.04
+        elif self.uncertainty < 0.14 and act == 2:
+            reward += 0.08
+        elif 0.14 <= self.uncertainty < 0.50 and act == 1:
+            reward += 0.35
         terminated = self.idx >= self.end_idx
         info = self.get_metrics() if terminated else {}
         return self._obs(), float(reward), terminated, False, info

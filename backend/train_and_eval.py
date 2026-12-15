@@ -233,7 +233,7 @@ def main() -> None:
             initial_battery=12.0,
             sample_energy=SAMPLE_ENERGY,
             idle_energy_per_s=IDLE_ENERGY_PER_S,
-            energy_weight=26.0,
+            energy_weight=16.5,
             random_start=True,
             randomize_budget=True,
             min_budget=8.0,
@@ -254,7 +254,7 @@ def main() -> None:
         seed=42,
         verbose=0,
     )
-    model.learn(total_timesteps=120000)
+    model.learn(total_timesteps=180000)
     model.save(str(MODEL_PATH))
     val_start = max(0, len(train_values) - len(test_values))
     val_events = [

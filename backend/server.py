@@ -213,12 +213,10 @@ class ControllerRuntime:
         if self.ble_client and self.ble_client.is_connected:
             msg = str(packet["sampling_interval_ms"]).encode("utf-8")
             try:
-                await self.ble_client.write_gatt_char(BLE_RX_UUID, msg, response=False)
-            except Exception:
-                try:
-                    await self.ble_client.write_gatt_char(BLE_RX_UUID, msg, response=True)
-                except Exception:
-                    pass
+                await self.ble_client.write_gatt_char(BLE_RX_UUID, msg, response=True)
+                print(f"BLE RX sent: {packet['sampling_interval_ms']} ms")
+            except Exception as e:
+                print(f"BLE RX write failed: {e}")
         await self.broadcast(packet)
 
     def _on_ble_notify(self, _sender: object, data: bytearray) -> None:
